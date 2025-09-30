@@ -1,0 +1,3 @@
+{
+  "/blogs/[blogID]/comments/page": "app/blogs/[blogID]/comments/page.js"
+}

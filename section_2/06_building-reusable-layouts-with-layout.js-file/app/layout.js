@@ -1,0 +1,14 @@
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <header style={{ background: "teal" }}>
+    <h1>Header</h1>
+
+        </header>
+        {children}
+        <footer style={{ background: "brown" }}>Footer</footer>
+      </body>
+    </html>
+  );
+}
